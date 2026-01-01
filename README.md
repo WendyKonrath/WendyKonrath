@@ -15,9 +15,11 @@
 
 **`Desenvolvedor Back-End`**
 
-Me chamo Wendy Oliveira Konrath, sou estudante de Ciência da Computação e trampo como Assistente de TI na Martec, onde meto a mão na massa com suporte técnico, automação e desenvolvimento de soluções que realmente resolvem problema. No dia a dia, jogo forte com Python, Golang, Java e JavaScript, criando desde scripts de automação até APIs e sistemas internos.
+Me chamo Wendy Oliveira Konrath e trabalho com desenvolvimento e automação focados em resolver problemas reais. Tenho experiência prática com suporte técnico, automações e construção de soluções que melhoram processos no dia a dia.
 
-Já atuei como freelancer back-end, desenvolvendo chatbot com IA em Go, APIs em Java/Spring Boot e integrações com bancos SQL. Curto transformar processos manuais em algo rápido, limpo e automatizado especialmente usando IA e automação.
+Minhas principais linguagens são Golang e Java, com foco em back-end, APIs e sistemas internos. Também utilizo Python e JavaScript como ferramentas de apoio para automação, scripts e integrações. Já atuei como freelancer back-end, desenvolvendo chatbots com IA em Go, APIs em Java com Spring Boot e integrações com bancos de dados SQL.
+
+Gosto de transformar processos manuais em soluções simples, rápidas e automatizadas, principalmente quando envolve IA, automação e código bem organizado.
 
 ---
 
