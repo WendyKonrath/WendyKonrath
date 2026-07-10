@@ -15,11 +15,12 @@
 
 **`Desenvolvedor Back-End`**
 
-Me chamo Wendy Oliveira Konrath e trabalho com desenvolvimento e automação focados em resolver problemas reais. Tenho experiência prática com suporte técnico, automações e construção de soluções que melhoram processos no dia a dia.
-
-Minhas principais linguagens são Golang e Java, com foco em back-end, APIs e sistemas internos. Também utilizo Python e JavaScript como ferramentas de apoio para automação, scripts e integrações. Já atuei como freelancer back-end, desenvolvendo chatbots com IA em Go, APIs em Java com Spring Boot e integrações com bancos de dados SQL.
-
-Gosto de transformar processos manuais em soluções simples, rápidas e automatizadas, principalmente quando envolve IA, automação e código bem organizado.
+Desenvolvedor Back-end com 2+ anos de experiência no desenvolvimento de APIs RESTful escaláveis com 
+Java (Spring Boot), Golang (Gin/Fiber) e Python (Flask/FastAPI). Atuo com ownership sobre soluções end-to
+end, desde a decisão de arquitetura até a documentação técnica (Swagger/OpenAPI, README). Experiência 
+em ambientes colaborativos com code review, CI/CD (GitHub Actions), Docker e práticas de DevSecOps. 
+Aprendo novas tecnologias com autonomia e me comunico de forma clara com times técnicos e não técnicos, 
+com foco em entrega de valor e código limpo (SOLID, Clean Code). 
 
 ---
 
