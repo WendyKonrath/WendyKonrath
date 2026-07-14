@@ -15,12 +15,7 @@
 
 **`Desenvolvedor Back-End`**
 
-Desenvolvedor Back-end com 2+ anos de experiência no desenvolvimento de APIs RESTful escaláveis com 
-Java (Spring Boot), Golang (Gin/Fiber) e Python (Flask/FastAPI). Atuo com ownership sobre soluções end-to
-end, desde a decisão de arquitetura até a documentação técnica (Swagger/OpenAPI, README). Experiência 
-em ambientes colaborativos com code review, CI/CD (GitHub Actions), Docker e práticas de DevSecOps. 
-Aprendo novas tecnologias com autonomia e me comunico de forma clara com times técnicos e não técnicos, 
-com foco em entrega de valor e código limpo (SOLID, Clean Code). 
+Desenvolvedor Back-End com mais de 2 anos de experiência no desenvolvimento de APIs RESTful escaláveis com Java (Spring Boot), Go (Gin/Fiber) e Python (Flask/FastAPI). Atua com ownership sobre soluções end-to-end, desde decisões de arquitetura até documentação técnica (Swagger/OpenAPI, README). Experiência em ambientes colaborativos com code review, CI/CD com GitHub Actions, Docker, autenticação JWT, RBAC, Clean Architecture e SOLID. Histórico em 10+ APIs entregues em contextos freelancer, com integração de LLMs, otimização de queries e containerização de aplicações. 
 
 ---
 
