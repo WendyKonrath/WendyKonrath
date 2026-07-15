@@ -6,7 +6,7 @@
 
 **Java (Spring Boot)** · **Go (Gin/Fiber)** · **Inteligência Artificial**
 
-*Arquitetando APIs escaláveis com elegância da concepção ao deploy.*
+*Arquitetando APIs escaláveis com elegância — da concepção ao deploy.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0D1117?style=for-the-badge&logo=linkedin&logoColor=2ECC71&labelColor=0D1117)](https://linkedin.com/in/wendykonrath)
 [![Email](https://img.shields.io/badge/Email-Contato-0D1117?style=for-the-badge&logo=gmail&logoColor=C9A227&labelColor=0D1117)](mailto:wendykonrath.contato@gmail.com)
@@ -61,9 +61,9 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wendykonrath&show_icons=true&locale=pt-br&bg_color=0D1117&title_color=2ECC71&text_color=C9C9C9&icon_color=C9A227&border_color=2ECC71&border_radius=10)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wendykonrath&show_icons=true&locale=pt-br&bg_color=0D1117&title_color=2ECC71&text_color=C9C9C9&icon_color=C9A227&border_color=2ECC71&border_radius=10&cache_seconds=86400)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wendykonrath&layout=compact&locale=pt-br&bg_color=0D1117&title_color=2ECC71&text_color=C9C9C9&border_color=2ECC71&border_radius=10)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wendykonrath&layout=compact&locale=pt-br&bg_color=0D1117&title_color=2ECC71&text_color=C9C9C9&border_color=2ECC71&border_radius=10&cache_seconds=86400)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=wendykonrath&background=0D1117&ring=2ECC71&fire=C9A227&currStreakLabel=2ECC71&sideLabels=C9C9C9&currStreakNum=C9A227&sideNums=C9C9C9&border=2ECC71&locale=pt_BR&border_radius=10)
 
